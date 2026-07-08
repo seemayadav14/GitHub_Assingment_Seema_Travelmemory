@@ -1,0 +1,18 @@
+Travel Memory Application Deployment Assignment
+
+GitHub Repository Link:
+[https://github.com/seemayadav14/GitHub_Assingment_Seema_Travelmemory]
+
+The complete source code, deployment configurations, documentation, screenshots, and architecture diagram for this assignment are available in the above GitHub repository.
+
+Repository Contents:
+
+* Travel Memory application source code
+* AWS EC2 deployment configuration
+* Nginx reverse proxy configuration
+* Load balancer setup details
+* Cloudflare DNS configuration
+* Deployment documentation with screenshots
+* Draw.io architecture diagram
+
+Please refer to the GitHub repository for all project files and implementation details.
